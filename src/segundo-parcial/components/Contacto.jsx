@@ -1,3 +1,4 @@
+
 import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
 
@@ -44,7 +45,11 @@ function Contacto() {
                     <label className="form-label">Mensaje</label>
                     <textarea name="message" rows="4" className="form-control" required />
                   </div>
-                  <button type="submit" className="btn btn-principal w-100" disabled={estado === "enviando"}>
+                  <button
+                    type="submit"
+                    className="btn btn-principal w-100"
+                    disabled={estado === "enviando"}
+                  >
                     {estado === "enviando" ? "Enviando..." : "Enviar mensaje"}
                   </button>
                 </form>
