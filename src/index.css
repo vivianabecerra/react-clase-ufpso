@@ -1,41 +1,10 @@
-/* Paleta unificada elegante */
+/* Fondo limpio y bordes redondeados suaves manteniendo colores originales */
 body {
-  background-color: #f1f5f9 !important;
-  color: #1e293b;
+  background-color: #f8fafc;
   font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
 }
 
-.bg-primary, .border-primary {
-  background-color: #1e3a8a !important;
-  border-color: #1e3a8a !important;
-}
-
-.bg-info, .border-info {
-  background-color: #2563eb !important;
-  border-color: #2563eb !important;
-}
-
-.text-info {
-  color: #2563eb !important;
-}
-
-.bg-warning, .border-warning {
-  background-color: #3b82f6 !important;
-  border-color: #3b82f6 !important;
-  color: #ffffff !important;
-}
-
-.bg-danger, .border-danger {
-  background-color: #0f172a !important;
-  border-color: #0f172a !important;
-}
-
-.bg-success, .border-success {
-  background-color: #0284c7 !important;
-  border-color: #0284c7 !important;
-}
-
 .card {
-  border-radius: 14px !important;
-  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06) !important;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
 }
