@@ -9,14 +9,15 @@ function Contacto() {
   const enviarCorreo = (e) => {
     e.preventDefault();
     setEstado("enviando");
-
-    emailjs
+    
+           emailjs
       .sendForm(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-        form.current,
-        { publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY }
-      )
+      "service_kkrzqa8",
+     "template_77ulzit",
+     form.current,
+      { publicKey: "Khabar674LkbnVYbf" }
+  )
+
       .then(() => {
         setEstado("ok");
         form.current.reset();
