@@ -47,7 +47,7 @@ function Contacto() {
                   </div>
                   <button
                     type="submit"
-                    className="btn btn-principal w-100"
+                    className="btn btn-primary w-100 py-2 fw-semibold"
                     disabled={estado === "enviando"}
                   >
                     {estado === "enviando" ? "Enviando..." : "Enviar mensaje"}
