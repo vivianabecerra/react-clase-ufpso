@@ -1,17 +1,21 @@
 export default function Footer() {
   return (
-    <footer id="footer" className="bg-dark text-white py-5 mt-5">
+    <footer
+      id="footer"
+      className="text-white py-3 mt-3"
+      style={{ backgroundColor: "#0f172a" }}
+    >
       <div className="container">
-        <div className="row align-items-center gy-4">
-          <div className="col-md-7 text-center text-md-start">
-            <h4 className="fw-bold mb-1">Kheyla Viviana Becerra Sánchez</h4>
-            <p className="text-secondary mb-0">
+        <div className="row align-items-center gy-2">
+          <div className="col-md-8 text-center text-md-start">
+            <h6 className="fw-bold mb-0">Kheyla Viviana Becerra Sánchez</h6>
+            <small className="text-white-50">
               Ingeniería de Sistemas · UFPSO · Ocaña, Norte de Santander
-            </p>
+            </small>
           </div>
 
-          <div className="col-md-5 text-center text-md-end">
-            <div className="d-inline-flex gap-3 fs-3">
+          <div className="col-md-4 text-center text-md-end">
+            <div className="d-inline-flex gap-3 fs-5">
               <a
                 href="https://github.com"
                 target="_blank"
@@ -41,14 +45,12 @@ export default function Footer() {
           </div>
         </div>
 
-        <hr className="border-secondary my-4" />
+        <hr className="border-secondary my-2 opacity-25" />
 
-        <p className="text-center text-secondary small mb-0">
+        <p className="text-center text-white-50 mb-0" style={{ fontSize: "0.75rem" }}>
           © {new Date().getFullYear()} Kheyla Viviana Becerra Sánchez — Todos los derechos reservados
         </p>
       </div>
     </footer>
   );
 }
-
-
