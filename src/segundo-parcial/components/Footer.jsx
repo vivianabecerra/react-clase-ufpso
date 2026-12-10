@@ -1,79 +1,54 @@
-import { useState } from "react";
-
-function Footer() {
-  const [form, setForm] = useState({ nombre: "", correo: "", mensaje: "" });
-  const [enviado, setEnviado] = useState(false);
-
-  const manejarCambio = (e) => {
-    setForm({ ...form, [e.target.name]: e.target.value });
-  };
-
-  const manejarEnvio = (e) => {
-    e.preventDefault();
-    setEnviado(true);
-    setForm({ nombre: "", correo: "", mensaje: "" });
-  };
-
+export default function Footer() {
   return (
-    <footer id="footer" className="bg-dark text-white py-5">
+    <footer id="footer" className="bg-dark text-white py-5 mt-5">
       <div className="container">
-        <div className="row g-4">
-          <div className="col-12 col-md-6">
-            <h4>Contáctame</h4>
-            {enviado && (
-              <div className="alert alert-success">¡Mensaje enviado correctamente!</div>
-            )}
-            <form onSubmit={manejarEnvio}>
-              <input
-                className="form-control mb-2"
-                name="nombre"
-                placeholder="Tu nombre"
-                value={form.nombre}
-                onChange={manejarCambio}
-                required
-              />
-              <input
-                className="form-control mb-2"
-                type="email"
-                name="correo"
-                placeholder="Tu correo"
-                value={form.correo}
-                onChange={manejarCambio}
-                required
-              />
-              <textarea
-                className="form-control mb-2"
-                name="mensaje"
-                rows="3"
-                placeholder="Tu mensaje"
-                value={form.mensaje}
-                onChange={manejarCambio}
-                required
-              ></textarea>
-              <button type="submit" className="btn btn-success">Enviar</button>
-            </form>
+        <div className="row align-items-center gy-4">
+          <div className="col-md-7 text-center text-md-start">
+            <h4 className="fw-bold mb-1">Kheyla Viviana Becerra Sánchez</h4>
+            <p className="text-secondary mb-0">
+              Ingeniería de Sistemas · UFPSO · Ocaña, Norte de Santander
+            </p>
           </div>
-          <div className="col-12 col-md-6 text-md-end">
-            <h5>Kheyla Viviana Becerra Sánchez</h5>
-            <p className="text-white-50">Ingeniería de Sistemas · UFPSO · Ocaña, Norte de Santander</p>
-            <a href="https://github.com/vivianabecerra" className="text-white fs-3 me-3">
-              <i className="bi bi-github"></i>
-            </a>
-            <a href="https://linkedin.com" className="text-white fs-3 me-3">
-              <i className="bi bi-linkedin"></i>
-            </a>
-            <a href="mailto:becerrakheyla1807@gmail.com" className="text-white fs-3">
-              <i className="bi bi-envelope"></i>
-            </a>
+
+          <div className="col-md-5 text-center text-md-end">
+            <div className="d-inline-flex gap-3 fs-3">
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white text-decoration-none"
+                aria-label="GitHub"
+              >
+                <i className="bi bi-github"></i>
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white text-decoration-none"
+                aria-label="LinkedIn"
+              >
+                <i className="bi bi-linkedin"></i>
+              </a>
+              <a
+                href="#contacto"
+                className="text-white text-decoration-none"
+                aria-label="Contacto"
+              >
+                <i className="bi bi-envelope-fill"></i>
+              </a>
+            </div>
           </div>
         </div>
-        <hr className="border-secondary" />
-        <p className="text-center mb-0 small">
-          © 2026 Kheyla Viviana Becerra Sánchez. Todos los derechos reservados.
+
+        <hr className="border-secondary my-4" />
+
+        <p className="text-center text-secondary small mb-0">
+          © {new Date().getFullYear()} Kheyla Viviana Becerra Sánchez — Todos los derechos reservados
         </p>
       </div>
     </footer>
   );
 }
 
-export default Footer;
+
