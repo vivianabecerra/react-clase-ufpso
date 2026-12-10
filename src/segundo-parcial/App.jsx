@@ -3,6 +3,7 @@ import Perfil from "./components/Perfil";
 import SobreMi from "./components/SobreMi";
 import Formacion from "./components/Formacion";
 import Habilidades from "./components/Habilidades";
+import Contacto from "./components/Contacto";
 import Footer from "./components/Footer";
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
       <div className="row g-0"><div className="col-12"><SobreMi /></div></div>
       <div className="row g-0"><div className="col-12"><Formacion /></div></div>
       <div className="row g-0"><div className="col-12"><Habilidades /></div></div>
+      <div className="row g-0"><div className="col-12"><Contacto /></div></div>
       <div className="row g-0"><div className="col-12"><Footer /></div></div>
     </div>
   );
