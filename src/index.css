@@ -8,3 +8,14 @@ body {
   border-radius: 12px;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
 }
+.navbar-cv {
+  background-color: #0f2a4a;
+}
+
+.navbar-cv .nav-link {
+  color: #ffffff;
+}
+
+.navbar-cv .nav-link:hover {
+  color: #9ec5fe;
+}
